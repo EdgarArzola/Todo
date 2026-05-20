@@ -10,6 +10,10 @@ Classic "Todo" SwiftUI app used as a reference for a clean, testable iOS archite
 - Recoverable error screen if Core Data fails to load instead of a launch-time crash.
 - Heavyweight Core Data migration (V1 → V2) demonstrates a real-world schema change: three RGB `Double` columns on `CategoryEntity` are consolidated into a single Transformable `UIColor` attribute.
 
+## Demo
+
+https://github.com/user-attachments/assets/7a8b6cd2-d9b5-47bf-b128-b11fa292c0ff
+
 ## Architecture
 
 ```
